@@ -1,0 +1,75 @@
+# Configurazione Jekyll per GitHub Pages
+
+# Informazioni del sito
+title: MyApp Documentation
+description: Guide complete per utilizzare MyApp
+author: Il Team MyApp
+email: support@myapp.example.com
+
+# URL del sito
+baseurl: "/talete"  # CAMBIA con il nome del TUO repository
+url: "https://m15studio.github.io"  # CAMBIA con il tuo username GitHub
+
+# Tema (scegli uno dei temi supportati)
+theme: jekyll-theme-cayman
+# Altri temi disponibili:
+# - jekyll-theme-minimal
+# - jekyll-theme-slate  
+# - jekyll-theme-architect
+# - jekyll-theme-time-machine
+
+# Lingua
+lang: it-IT
+
+# Markdown
+markdown: kramdown
+kramdown:
+  input: GFM
+  syntax_highlighter: rouge
+
+# Plugin
+plugins:
+  - jekyll-relative-links
+  - jekyll-optional-front-matter
+  - jekyll-readme-index
+  - jekyll-seo-tag
+
+# Configurazione relative links
+relative_links:
+  enabled: true
+  collections: false
+
+# File da escludere
+exclude:
+  - README-dev.md
+  - Gemfile
+  - Gemfile.lock
+  - node_modules
+  - vendor
+  - .git
+  - .gitignore
+
+# Navigazione personalizzata (opzionale)
+navigation:
+  - title: Home
+    url: /
+  - title: Guida Rapida
+    url: /guida-esempio
+  - title: Guide Avanzate
+    url: /avanzate
+  - title: FAQ
+    url: /faq
+  - title: Supporto
+    url: /supporto
+
+# Social (opzionale - per SEO)
+social:
+  twitter: myapp
+  github: myapp/docs
+
+# Google Analytics (opzionale)
+# google_analytics: UA-XXXXXXXXX-X
+
+# Impostazioni SEO
+title_separator: "|"
+logo: /assets/images/logo.png
